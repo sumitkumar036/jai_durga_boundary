@@ -84,7 +84,7 @@ This repository contains the **production build** deployed to GitHub Pages. The 
 
 ## Author
 
-**Sumit Kumar**
+**Sumit Kumar**<br>
 Lead Engineer | React, Python, CI/CD (Jenkins, Docker, SonarQube)
 
 - LinkedIn: https://www.linkedin.com/in/sumitkumar036/
